@@ -1,0 +1,11 @@
+C:\Users\CL2~PC30\source\repos\WinFormsApp17\obj\Debug\net8.0-windows\WinFormsApp17.DashBoard.resources
+C:\Users\CL2~PC30\source\repos\WinFormsApp17\obj\Debug\net8.0-windows\WinFormsApp17.Form1.resources
+C:\Users\CL2~PC30\source\repos\WinFormsApp17\obj\Debug\net8.0-windows\WinFormsApp17.Form2.resources
+C:\Users\CL2~PC30\source\repos\WinFormsApp17\obj\Debug\net8.0-windows\WinFormsApp17.LOGIN.resources
+C:\Users\CL2~PC30\source\repos\WinFormsApp17\obj\Debug\net8.0-windows\WinFormsApp17.RegisterStudents.resources
+C:\Users\CL2~PC30\source\repos\WinFormsApp17\obj\Debug\net8.0-windows\WinFormsApp17.StudentList.resources
+C:\Users\CL2~PC30\source\repos\WinFormsApp17\obj\Debug\net8.0-windows\WinFormsApp17.csproj.GenerateResource.cache
+C:\Users\CL2~PC30\source\repos\WinFormsApp17\obj\Debug\net8.0-windows\WinFormsApp17.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CL2~PC30\source\repos\WinFormsApp17\obj\Debug\net8.0-windows\WinFormsApp17.AssemblyInfoInputs.cache
+C:\Users\CL2~PC30\source\repos\WinFormsApp17\obj\Debug\net8.0-windows\WinFormsApp17.AssemblyInfo.cs
+C:\Users\CL2~PC30\source\repos\WinFormsApp17\obj\Debug\net8.0-windows\WinFormsApp17.csproj.CoreCompileInputs.cache
